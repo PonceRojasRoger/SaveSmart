@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SaveSmart</string>
+    
+    <!-- Facebook Configuration -->
+    <!-- IMPORTANTE: Reemplaza estos valores con tu App ID y Client Token de Facebook -->
+    <!-- 1. Ve a https://developers.facebook.com/ -->
+    <!-- 2. Crea una app o usa una existente -->
+    <!-- 3. Obtén tu App ID y Client Token -->
+    <!-- 4. Reemplaza los valores aquí -->
+    <string name="facebook_app_id">YOUR_FACEBOOK_APP_ID</string>
+    <string name="facebook_client_token">YOUR_FACEBOOK_CLIENT_TOKEN</string>
+    <string name="fb_login_protocol_scheme">fbYOUR_FACEBOOK_APP_ID</string>
+</resources>
